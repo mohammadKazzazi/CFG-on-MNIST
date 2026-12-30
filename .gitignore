@@ -7,8 +7,6 @@ __pycache__/
 # Runtime data, checkpoints, and generated files
 /work/
 work.zip
-/artifacts/*
-!/artifacts/README.md
 /analysis/figures/
 
 # Earlier report drafts and local references

@@ -10,7 +10,7 @@ How does classifier-free guidance (CFG) change the digits a diffusion model gene
 2. Select **Runtime → Change runtime type → GPU**, then **Runtime → Run all**.
 3. Use the displayed figures and CSV outputs, or download the `work.zip` exported by the last cell.
 
-A fresh run downloads MNIST, trains both diffusion models and the evaluation classifier, and generates 44,000 images across the guidance sweep and clipping experiments, plus the sampling-range checks. The recorded run took about **1 hour 40 minutes on a T4**. To resume, upload your own `work.zip` to the Colab working directory before **Run all**. See the [archive instructions](artifacts/README.md).
+A fresh run downloads MNIST, trains both diffusion models and the evaluation classifier, and generates 44,000 images across the guidance sweep and clipping experiments, plus the sampling-range checks. The recorded run took about **1 hour 40 minutes on a T4**. To resume, upload your own `work.zip` to the Colab working directory before **Run all**.
 
 ## Method
 
@@ -37,7 +37,7 @@ python analysis/plots.py
 python analysis/forward.py
 ```
 
-With the optional archive, `python analysis/plots.py artifacts/work.zip` reads the corresponding samples directly from that run.
+To read samples from your own run, pass the path to its archive, for example `python analysis/plots.py /path/to/work.zip`.
 
 ## Results
 
