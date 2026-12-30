@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "baseline_epochs": 12,
+  "ema_epochs": 60,
+  "ema_decay": 0.999,
+  "classifier_epochs": 8,
+  "train_batch_size": 128,
+  "eval_batch_size": 32,
+  "samples_per_digit": 200,
+  "guidance_weights": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0,
+    16.0
+  ],
+  "sample_steps": 256,
+  "train_lambda": [
+    -20.0,
+    20.0
+  ],
+  "sample_lambda": [
+    -10.0,
+    10.0
+  ],
+  "variance_mix_v": 0.3,
+  "p_uncond": 0.1,
+  "learning_rate": 0.0002,
+  "torch_version": "2.14.1+cu130",
+  "torchvision_version": "0.29.1+cu130"
+}

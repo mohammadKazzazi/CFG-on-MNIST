@@ -1,0 +1,2 @@
+source,n_heldout,n_reference,mnist_frechet
+mnist_test_split,2000,8000,8.778711197499433

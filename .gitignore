@@ -1,0 +1,15 @@
+# Editor, OS, and Python files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Runtime data, checkpoints, and generated files
+/work/
+work.zip
+/artifacts/*
+!/artifacts/README.md
+/analysis/figures/
+
+# Earlier report drafts and local references
+/local/

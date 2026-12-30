@@ -1,0 +1,7 @@
+model,setting,lambda_min,lambda_max,clip_xhat,outside_pixel_fraction,max_abs_pixel,class_match_if_valid
+baseline_12ep,full_no_clip,-20.0,20.0,False,0.999601423740387,4445.45458984375,nan
+baseline_12ep,full_clipped,-20.0,20.0,True,0.0,1.0,0.875
+baseline_12ep,adapted_no_clip,-10.0,10.0,False,0.0,1.1018166542053223,0.90625
+ema_60ep,full_no_clip,-20.0,20.0,False,0.9985451102256775,1435.535888671875,nan
+ema_60ep,full_clipped,-20.0,20.0,True,0.0,1.0,0.953125
+ema_60ep,adapted_no_clip,-10.0,10.0,False,0.0,1.030043601989746,0.953125
